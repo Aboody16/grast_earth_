@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2557"/>
+      <stop offset="100%" stop-color="#050b1c"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff7cc"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dome" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="110" cy="115" r="4" fill="#e0f2fe" opacity="0.8"/>
+  <circle cx="400" cy="98" r="3" fill="#e0f2fe" opacity="0.7"/>
+  <circle cx="355" cy="150" r="2.5" fill="#bae6fd" opacity="0.6"/>
+  <circle cx="165" cy="160" r="2.5" fill="#bae6fd" opacity="0.6"/>
+  <!-- Dome -->
+  <path d="M84 316 C84 188 162 110 256 110 C350 110 428 188 428 316" fill="url(#dome)" stroke="#7dd3fc" stroke-width="6" stroke-opacity="0.65"/>
+  <!-- Disc Underside -->
+  <path d="M84 316 C84 368 162 404 256 404 C350 404 428 368 428 316" fill="#1e293b" stroke="#64748b" stroke-width="5"/>
+  <!-- Flat Disc Top -->
+  <ellipse cx="256" cy="316" rx="172" ry="62" fill="#0d4f82" stroke="#e0f2fe" stroke-width="10"/>
+  <!-- Continents silhouettes -->
+  <ellipse cx="220" cy="310" rx="44" ry="18" fill="#5da666" opacity="0.9"/>
+  <ellipse cx="305" cy="322" rx="38" ry="15" fill="#c8a970" opacity="0.9"/>
+  <ellipse cx="256" cy="292" rx="26" ry="9" fill="#e0f2fe" opacity="0.85"/>
+  <!-- Sun Orbit -->
+  <ellipse cx="256" cy="224" rx="108" ry="30" fill="none" stroke="#fbbf24" stroke-width="3" stroke-dasharray="10 8" opacity="0.7"/>
+  <!-- Sun Glow & Sphere -->
+  <circle cx="322" cy="206" r="46" fill="url(#sun)"/>
+  <circle cx="322" cy="206" r="22" fill="#fde047"/>
+  <!-- Moon -->
+  <circle cx="182" cy="238" r="14" fill="#dbeafe"/>
+</svg>
