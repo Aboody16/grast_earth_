@@ -1,0 +1,20 @@
+{
+  "name": "أطلس الأرض المسطحة 3D",
+  "short_name": "الأرض 3D",
+  "description": "تطبيق تفاعلي ثلاثي الأبعاد يستعرض نموذج الأرض المسطحة المقترح وحركة الشمس والقمر والقبة السماوية مع وضع مقارنة كروي علمي.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#091024",
+  "theme_color": "#0b1224",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
